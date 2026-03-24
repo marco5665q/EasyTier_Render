@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: easytier-node  # 你可以改成你喜欢的名字
+    runtime: docker
+    plan: free           # 使用免费计划
+    region: singapore
+    envVars:
+      - key: ET_NAME
+        description: "你的虚拟网络名称"
+        sync: false
+      - key: ET_SECRET
+        description: "你的虚拟网络密码"
+        sync: false
+      - key: ET_IPV4
+        value: "10.99.0.1" # 服务器在虚拟网中的 IP
+      - key: PORT
+        value: "10000"
